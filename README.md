@@ -2,9 +2,9 @@
 
 A modern black-and-gold restaurant website for **Sabbir's Kitchen**. The interface was designed in **Figma** and built as a single-page site with **HTML, CSS and JavaScript**.
 
-🔗 **Live site:** https://sabbiradid.github.io/sabbirs-kitchen-figma-project/
+ **Live site: https://sabbiradid.github.io/sabbirs-kitchen-figma-project/
 
-🎨 **Figma design:** _Add your Figma file link here_
+ **Figma design: https://www.figma.com/design/SJ4eHRFkF6KiyzfHSucGTO/Untitled?node-id=0-1&t=A1dmc5f9UxYUfUbD-1
 
 ## Features
 
